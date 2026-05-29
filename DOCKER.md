@@ -215,9 +215,16 @@ Docker compose is een tool voor het definiëren van multi-container applicaties.
 
 ![Docker compose](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/Docker%20compose.png)
 
-_Uitleg compose.yaml bestand:_
+_Ontleden van compose.yaml bestand met bijbehorende uitleg:_
 
-* web 
-* * d
-* redis
+
+* **web: applicatie**
+* build: image moet gebouwd worden door Docker adhv de Dockerfile.
+* ports: regeling netwerkverkeer.
+* environment: regeling omgevingsvariabelen.
+* **redis: Snelle, in-memory datastore om gegevens tijdelijk op te slaan.**
+* image:redis:alpine: Docker haalt een kant-en-klare redis image op vanaf Docker Hub.
+
+Op basis van de lokale bestanden bouwt de script de webapplicatie en downloadt een redis-database. Het script ervoor zorgt dat de applicatie verbinding kan maken met de database nadat beide componenten, de web service en de redis service, tegelijkertijd worden opgestart.
+
 
