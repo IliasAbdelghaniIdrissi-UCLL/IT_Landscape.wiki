@@ -72,13 +72,15 @@ _belangrijke onderdelen & opties:_
 * docker/getting-started: naam van de image die Docker zal uitvoeren.
 
 
-Bijbehorende runnende container in Docker Desktop
+**Bijbehorende runnende container in Docker Desktop**
 ![Container running](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20running.png)
 
 ### Commando: docker Start [naam_container]
 ![Docker Start](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20start.png)
 _Uitleg commando:_
+
 Opstarten van een eerder gestopte container. Het hervat een bestaande container, maakt geen nieuwe aan.
+
 _belangrijke onderdelen & opties:_
 
 * -a of --attach: Koppelt de terminal met opstartende container voor toonbare outputs/logs.
@@ -88,7 +90,9 @@ _belangrijke onderdelen & opties:_
 ### Commando: docker build -t [naam_applicatie] .
 ![Docker build](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20%20build%20-t.png)
 _Uitleg commando:_
+
 Op basis van een teksbestand genaamd de Dockerfile, bouwt dit een nieuwe Docke-image aan.
+
 _belangrijke onderdelen & opties:_
 
 * -t [naam_applicatie] of --tag: naamgeving image.
@@ -98,7 +102,9 @@ _belangrijke onderdelen & opties:_
 ### Commando: docker images -a
 ![Docker images](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20images%20-a.png)
 _Uitleg commando:_
+
 Overzicht van de Docker-images op de locale systeem.
+
 _belangrijke onderdelen & opties:_
 
 * -a of --all: forceert Docker om alle images te tonen.
@@ -106,7 +112,9 @@ _belangrijke onderdelen & opties:_
 ### Commando: docker container stats
 ![Docker container stats](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20container%20stats.png)
 _Uitleg commando:_
+
 Voor alle draaiende containers is er een continu verversend dashboard met het recourcegebruik, waaronder het CPU-gebruik, zichtbaar.
+
 _belangrijke onderdelen & opties:_
 
 * --no-stream: Snapshot in plaats van een continu verversend dashboard.
@@ -114,7 +122,9 @@ _belangrijke onderdelen & opties:_
 ### Commando: docker info
 ![Docker info](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20info.png)
 _Uitleg commando:_
+
 Overzicht van systeembrede informatie over de Docker-installatie.
+
 _belangrijke onderdelen & opties:_
 
 * -f of --format: output formatteren indien het gebruiken van gegevens in een script.
@@ -122,7 +132,9 @@ _belangrijke onderdelen & opties:_
 ### Commando: docker login -u [naam]
 ![Docker login](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20login%20-u.png)
 _Uitleg commando:_
+
 Login op een Docker-registry om private images te kunnen publiceren.
+
 _belangrijke onderdelen & opties:_
 
 * -u [naam]: Aangeven van de gebruikersnaam.
@@ -130,7 +142,9 @@ _belangrijke onderdelen & opties:_
 ### Commando: docker ps -a
 ![Docker ps](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20ps%20-a.png)
 _Uitleg commando:_
+
 Toont een lijt van containers.
+
 _belangrijke onderdelen & opties:_
 
 * -a of --all: Toont ook alle gestopte of vastgelopen containers.
@@ -138,13 +152,16 @@ _belangrijke onderdelen & opties:_
 ### Commando: docker version
 ![Docker version](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20version.png)
 _Uitleg commando:_
+
 Toont de exacte versie van de Docker Client.
 
 
 ### Commando: docker rm -f [naam_container]
 ![Docker rm](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20rm%20-f.png)
 _Uitleg commando:_
+
 Verwijdert een specifieke container van de harde schijf.
+
 _belangrijke onderdelen & opties:_
 
 * -f of --force: Normaal zou een container eerst moeten stoppen met de commande _docker stop_ voordat het mogelijk is om het te kunnen verwijderen. Met de -f optie is dat echter niet nodig.
