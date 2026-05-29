@@ -1,9 +1,9 @@
 # 1. **Inleiding tot Docker**   
 
 ## _Wat is docker en voor wat wordt het gebruikt?_     
-Ontwikkelaars hebben de mogelijkheid om applicaties en hun afhankelijkheden te verpakken in zogenaamde 'containers' aan de hand van Docker. Het vaak voorkomende probleem in de IT-wereld: "It works on my machine" waarbij code perfect werkt op de laptop van de ontwikkelaar, maar op de test- of productieserver crashte door eventuele verschillen in het besturingssysteem of ontbrekende software. Docker zorgt namelijk voor een oplossing hiervoor aan de hand van images. 
+Ontwikkelaars hebben de mogelijkheid om applicaties en hun afhankelijkheden te verpakken in zogenaamde 'containers' aan de hand van Docker. Het vaak voorkomende probleem in de IT-wereld: "It works on my machine" waarbij code perfect werkt op de laptop van de ontwikkelaar, maar op de test- of productieserver crasht door eventuele verschillen in het besturingssysteem of ontbrekende software. Docker zorgt namelijk voor een oplossing hiervoor aan de hand van images. 
 
-### _Het verschil tussen een image en een container_    
+#### _Het verschil tussen een image en een container_    
 Het is cruciaal om te weten wat de verschillen zijn tussen containers en images om te begrijpen wat ze effectief doen. 
 
 * De image: Het is een alleen-lezen (read-only) bestand die fungeert als de blauwdruk van een programma. het is een gestandaardiseerd en geïsoleerd pakket waarbij alles wat de applicatie nodig heeft erin wordt gestopt.
@@ -15,7 +15,7 @@ Het is cruciaal om te weten wat de verschillen zijn tussen containers en images 
 
 
 
-### _De aanloop naar Docker: Waarom het IT-landschap moest veranderen_
+#### _De aanloop naar Docker: Waarom het IT-landschap moest veranderen_
 
 Virtual Machines (VM) is een virtuele versie van een fysieke computer die zich gedraagt als een compleet eigen apparaat. Vóór het gebruik van Docker werden via VM's applicaties vaak geïsoleerd. Er was nood aan verandering door de volgende bijbehorende nadelen:
 
@@ -39,7 +39,7 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 
 ![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%201.png)
 
-## Stap 2: Volg de stappen op het scherm en voer het gedownloade installatiebestand uit.
+## Stap 2: Voer het gedownloade installatiebestand uit. Volg vervolgens de stappen op het scherm:
 
 ### Configuratie Docker
 ![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%202%20-%20configuration.png)
@@ -54,6 +54,8 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 ### Welcome to Docker!
 ![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20-%20welcome%20to%20Docker.png)
 
+
+# 3. Basiscommando's Docker
 
 
 
