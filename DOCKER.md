@@ -42,20 +42,67 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 ## Stap 2: Voer het gedownloade installatiebestand uit. Volg vervolgens de stappen op het scherm:
 
 ### Configuratie Docker
-![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%202%20-%20configuration.png)
+![Configuratie Docker](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%202%20-%20configuration.png)
 ### Installatie gelukt
-![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%203%20-%20succeeded.png)
+![Installatie gelukt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%203%20-%20succeeded.png)
 ### Linux updaten indien nodig
-![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%204%20-%20linux.png)
+![Linux updaten](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%204%20-%20linux.png)
 ### Linux up to date
-![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%204%20-%20linux%20update%20completed.png)
+![Linux](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%204%20-%20linux%20update%20completed.png)
 ### Bijna klaar!
-![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20%3D%20service%20agreement.png)
+![Bijna klaar!](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20%3D%20service%20agreement.png)
 ### Welcome to Docker!
-![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20-%20welcome%20to%20Docker.png)
+![Docker](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20-%20welcome%20to%20Docker.png)
 
 
 # 3. Basiscommando's Docker
+
+## De onderstaande basiscommando's zijn toegepast aan de container die te vinden is op [de Docker 101 tutorial](https://www.docker.com/101-tutorial/)
+
+### Docker run commando met bijbehorende runnende container in Docker Desktop
+![Docker run](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20run.png)
+![Container running](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20running.png)
+_Uitleg commando:_
+
+### Docker Start
+![Docker Start](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20start.png)
+_Uitleg commando:_
+
+### Docker build -t
+![Docker build](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20%20build%20-t.png)
+_Uitleg commando:_
+
+### Docker images -a
+![Docker images](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20images%20-a.png)
+_Uitleg commando:_
+
+### Docker container stats
+![Docker container stats](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20container%20stats.png)
+_Uitleg commando:_
+
+### Docker info
+![Docker info](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20info.png)
+_Uitleg commando:_
+
+### Docker login -u
+![Docker login](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20login%20-u.png)
+_Uitleg commando:_
+
+### Docker ps -a
+![Docker ps](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20ps%20-a.png)
+_Uitleg commando:_
+
+### Docker version
+![Docker version](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20version.png)
+_Uitleg commando:_
+
+### Docker search nginx
+![Docker search nginx](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20search%20nginx.png)
+_Uitleg commando:_
+
+### Docker rm -f
+![Docker rm](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20rm%20-f.png)
+_Uitleg commando:_
 
 
 
