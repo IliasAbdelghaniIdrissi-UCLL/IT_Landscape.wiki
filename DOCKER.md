@@ -64,7 +64,6 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 _Uitleg commando:_
 Dit commando maakt op basis van de image (docker/getting-started) een nieuwe container aan en start deze direct op.
 _belangrijke onderdelen & opties:_
-
 * -d of --detach: de container zal hierdoor in de achtergrond draaiien.
 * -p 80:80 of --publish: koppeling met een netwerkpoort.
 * docker/getting-started: naam van de image die Docker zal uitvoeren.
@@ -78,7 +77,6 @@ Bijbehorende runnende container in Docker Desktop
 _Uitleg commando:_
 Opstarten van een eerder gestopte container. Het hervat een bestaande container, maakt geen nieuwe aan.
 _belangrijke onderdelen & opties:_
-
 * -a of --attach: Koppelt de terminal met opstartende container voor toonbare outputs/logs.
 * -i of --interactive: interactieve commando's.
 
@@ -88,7 +86,6 @@ _belangrijke onderdelen & opties:_
 _Uitleg commando:_
 Op basis van een teksbestand genaamd de Dockerfile, bouwt dit een nieuwe Docke-image aan.
 _belangrijke onderdelen & opties:_
-
 * -t [naam_applicatie] of --tag: naamgeving image.
 * . (de punt): Geeft de 'build context' aan. Opsporing Dockerfile; gebruik adhv de bestanden in deze map om de image te bouwen.
 
