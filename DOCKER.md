@@ -57,12 +57,14 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 
 # 3. Basiscommando's Docker
 
-## De onderstaande basiscommando's zijn toegepast aan de container die te vinden is op [de Docker 101 tutorial](https://www.docker.com/101-tutorial/)
+## De onderstaande basiscommando's zijn toegepast aan de container die te vinden is op de [Docker 101 tutorial](https://www.docker.com/101-tutorial/) webpagina.
 
 ### Commando: docker run -dp 80:80 docker/getting-started
 ![Docker run](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20run.png)
 _Uitleg commando:_
+
 Dit commando maakt op basis van de image (docker/getting-started) een nieuwe container aan en start deze direct op.
+
 _belangrijke onderdelen & opties:_
 
 * -d of --detach: de container zal hierdoor in de achtergrond draaiien.
