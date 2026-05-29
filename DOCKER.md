@@ -64,6 +64,7 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 _Uitleg commando:_
 Dit commando maakt op basis van de image (docker/getting-started) een nieuwe container aan en start deze direct op.
 _belangrijke onderdelen & opties:_
+
 * -d of --detach: de container zal hierdoor in de achtergrond draaiien.
 * -p 80:80 of --publish: koppeling met een netwerkpoort.
 * docker/getting-started: naam van de image die Docker zal uitvoeren.
@@ -77,6 +78,7 @@ Bijbehorende runnende container in Docker Desktop
 _Uitleg commando:_
 Opstarten van een eerder gestopte container. Het hervat een bestaande container, maakt geen nieuwe aan.
 _belangrijke onderdelen & opties:_
+
 * -a of --attach: Koppelt de terminal met opstartende container voor toonbare outputs/logs.
 * -i of --interactive: interactieve commando's.
 
@@ -86,6 +88,7 @@ _belangrijke onderdelen & opties:_
 _Uitleg commando:_
 Op basis van een teksbestand genaamd de Dockerfile, bouwt dit een nieuwe Docke-image aan.
 _belangrijke onderdelen & opties:_
+
 * -t [naam_applicatie] of --tag: naamgeving image.
 * . (de punt): Geeft de 'build context' aan. Opsporing Dockerfile; gebruik adhv de bestanden in deze map om de image te bouwen.
 
@@ -93,51 +96,56 @@ _belangrijke onderdelen & opties:_
 ### Commando: docker images -a
 ![Docker images](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20images%20-a.png)
 _Uitleg commando:_
-
+Overzicht van de Docker-images op de locale systeem.
 _belangrijke onderdelen & opties:_
-* -t
+
+* -a of --all: forceert Docker om alle images te tonen.
 
 ### Commando: docker container stats
 ![Docker container stats](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20container%20stats.png)
 _Uitleg commando:_
+Voor alle draaiende containers is er een continu verversend dashboard met het recourcegebruik, waaronder het CPU-gebruik, zichtbaar.
 _belangrijke onderdelen & opties:_
-* -t
+
+* --no-stream: Snapshot in plaats van een continu verversend dashboard.
 
 ### Commando: docker info
 ![Docker info](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20info.png)
 _Uitleg commando:_
+Overzicht van systeembrede informatie over de Docker-installatie.
 _belangrijke onderdelen & opties:_
-* -t
+
+* -f of --format: output formatteren indien het gebruiken van gegevens in een script.
 
 ### Commando: docker login -u [naam]
 ![Docker login](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20login%20-u.png)
 _Uitleg commando:_
+Login op een Docker-registry om private images te kunnen publiceren.
 _belangrijke onderdelen & opties:_
-* -t
+
+* -u [naam]: Aangeven van de gebruikersnaam.
 
 ### Commando: docker ps -a
 ![Docker ps](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20ps%20-a.png)
 _Uitleg commando:_
+Toont een lijt van containers.
 _belangrijke onderdelen & opties:_
-* -t
+
+* -a of --all: Toont ook alle gestopte of vastgelopen containers.
 
 ### Commando: docker version
 ![Docker version](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20version.png)
 _Uitleg commando:_
-_belangrijke onderdelen & opties:_
-* -t
+Toont de exacte versie van de Docker Client.
 
-### Commando: docker search nginx
-![Docker search nginx](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20search%20nginx.png)
-_Uitleg commando:_
-_belangrijke onderdelen & opties:_
-* -t
 
-### Commando: docker rm -f [naam_container
+### Commando: docker rm -f [naam_container]
 ![Docker rm](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20rm%20-f.png)
 _Uitleg commando:_
+Verwijdert een specifieke container van de harde schijf.
 _belangrijke onderdelen & opties:_
-* -t
+
+* -f of --force: Normaal zou een container eerst moeten stoppen met de commande _docker stop_ voordat het mogelijk is om het te kunnen verwijderen. Met de -f optie is dat echter niet nodig.
 
 
 
