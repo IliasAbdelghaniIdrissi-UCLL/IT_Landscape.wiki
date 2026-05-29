@@ -59,10 +59,13 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 
 ## De onderstaande basiscommando's zijn toegepast aan de container die te vinden is op [de Docker 101 tutorial](https://www.docker.com/101-tutorial/)
 
-### Commando: docker run -dp 80:80 docker/getting started + bijbehorende runnende container in Docker Desktop
+### Commando: docker run -dp 80:80 docker/getting-started
 ![Docker run](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20run.png)
-![Container running](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20running.png)
 _Uitleg commando:_
+
+
+Bijbehorende runnende container in Docker Desktop
+![Container running](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20running.png)
 
 ### Commando: docker Start [naam_container]
 ![Docker Start](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20start.png)
