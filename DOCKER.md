@@ -35,11 +35,11 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 
 2. **Installatie-instructies Docker**
 
-Stap 1: Ga naar de [website](https://www.docker.com/products/docker-desktop/) van Docker en download Docker Desktop, beschikbaar voor Mac, Linux en Windows. 
+# Stap 1: Ga naar de [website](https://www.docker.com/products/docker-desktop/) van Docker en download Docker Desktop, beschikbaar voor Mac, Linux en Windows. 
 
 ![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%201.png)
 
-Stap 2: Volg de stappen op het scherm en voer het gedownloade installatiebestand uit.
+# Stap 2: Volg de stappen op het scherm en voer het gedownloade installatiebestand uit.
 
 ## Configuratie Docker
 ![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%202%20-%20configuration.png)
