@@ -204,3 +204,14 @@ CMD ["node", "app.js"]
 
 * Finale taak zodanig dat de applicattie opstart zodra de container zal runnen.
 
+
+# 5. Docker Compose
+
+Docker compose is een tool voor het definiëren van multi-container applicaties. Bij complexe applicaties is er sprake van meerdere onderdelen; een webserver, een database,... Docker compose stelt men in staat om de controle over de hele applicatiestack te vereenvoudigen in plaats van elke container afzonderlijk te beheren. Docker compose zorgt ervoor dat verschillende containers dus beheerd kunnen worden als 1 applicatie. Simpelweg gezegd is Docker Compose de universele afstandsbediening waarmee je alle losse onderdelen van je applicatie met slechts één druk op de knop tegelijk opstart en laat samenwerken als één geheel. 
+
+### Belangrijke Docker compose kenmerken:
+* YAML-configuratiebestand =  één configuratie: Alle services en netwerken worden beheert in dit configuratiebestand.
+* Slechts één commando nodig om alles één keer op te starten.
+
+
+
