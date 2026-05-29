@@ -164,11 +164,29 @@ Verwijdert een specifieke container van de harde schijf.
 
 _belangrijke onderdelen & opties:_
 
-* -f of --force: Normaal zou een container eerst moeten stoppen met de commande _docker stop_ voordat het mogelijk is om het te kunnen verwijderen. Met de -f optie is dat echter niet nodig.
+* -f of --force: Normaal zou een container eerst moeten stoppen met de commande _docker stop_ voordat het mogelijk is om het te kunnen verwijderen. Met de -f optie is dat echter niet nodig. 
 
 
+# 4. Dockerfile
 
+Een Dockerfile is een tekstbestand dat alle instructies bevat om een Docker image te bouwen. De tekstbestand heeft altijd dezelfde naam, namelijk Dockerfile, en heeft bijgevolg geen extensie (.txt, ...). De Dockerfile fungeert als een blauwdruk die de omgevingsconfiguratie (beheer van specifieke instellingen voor verschillende operationele omgevingen) automatiseert, zodanig dat de applicatie volledig functioneert op elke hardware- of cloudomgeving. 
 
+#### Dockerfile
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/De%20Dockerfile.png)
 
+### Custom Dockerfile + uitleg:
 
+FROM node:22 = 
+
+WORKDIR /mijn-project = 
+
+COPY package.json ./ = 
+
+RUN npm install = 
+
+COPY . . = 
+
+EXPOSE 8080 = 
+
+CMD ["node", "app.js"] = 
 
