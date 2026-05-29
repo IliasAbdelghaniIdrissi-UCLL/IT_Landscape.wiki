@@ -41,12 +41,18 @@ Stap 1: Ga naar de [website](https://www.docker.com/products/docker-desktop/) va
 
 Stap 2: Volg de stappen op het scherm en voer het gedownloade installatiebestand uit.
 
-![Configuratie Docker](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%202%20-%20configuration.png)
-![Installatie gelukt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%203%20-%20succeeded.png)
-![Linux updaten indien nodig](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%204%20-%20linux.png)
-![Linux up to date](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%204%20-%20linux%20update%20completed.png)
-![Bijna klaar!](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20%3D%20service%20agreement.png)
-![Welcome to Docker!](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20-%20welcome%20to%20Docker.png)
+## Configuratie Docker
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%202%20-%20configuration.png)
+## Installatie gelukt
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%203%20-%20succeeded.png)
+## Linux updaten indien nodig
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%204%20-%20linux.png)
+## Linux up to date
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%204%20-%20linux%20update%20completed.png)
+## Bijna klaar!
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20%3D%20service%20agreement.png)
+## Welcome to Docker!
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/install%205%20-%20welcome%20to%20Docker.png)
 
 
 
