@@ -215,3 +215,10 @@ Docker compose is een tool voor het definiëren van multi-container applicaties.
 
 ![Docker compose](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/Docker%20compose.png)
 
+_Uitleg compose.yaml bestand:_
+
+* web 
+* * applicatie
+* redis
+* * De database/cache
+
