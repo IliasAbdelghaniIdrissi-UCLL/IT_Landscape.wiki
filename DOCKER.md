@@ -59,48 +59,48 @@ Containers gebruiken geen zware hypervisor, maar een lichtgewicht Container Engi
 
 ## De onderstaande basiscommando's zijn toegepast aan de container die te vinden is op [de Docker 101 tutorial](https://www.docker.com/101-tutorial/)
 
-### Docker run commando met bijbehorende runnende container in Docker Desktop
+### Commando: docker run -dp 80:80 docker/getting started + bijbehorende runnende container in Docker Desktop
 ![Docker run](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20run.png)
 ![Container running](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20running.png)
 _Uitleg commando:_
 
-### Docker Start
+### Commando: docker Start [naam_container]
 ![Docker Start](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20start.png)
 _Uitleg commando:_
 
-### Docker build -t
+### Commando: docker build -t [naam_applicatie] .
 ![Docker build](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20%20build%20-t.png)
 _Uitleg commando:_
 
-### Docker images -a
+### Commando: docker images -a
 ![Docker images](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20images%20-a.png)
 _Uitleg commando:_
 
-### Docker container stats
+### Commando: docker container stats
 ![Docker container stats](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20container%20stats.png)
 _Uitleg commando:_
 
-### Docker info
+### Commando: docker info
 ![Docker info](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20info.png)
 _Uitleg commando:_
 
-### Docker login -u
+### Commando: docker login -u [naam]
 ![Docker login](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20login%20-u.png)
 _Uitleg commando:_
 
-### Docker ps -a
+### Commando: docker ps -a
 ![Docker ps](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20ps%20-a.png)
 _Uitleg commando:_
 
-### Docker version
+### Commando: docker version
 ![Docker version](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20version.png)
 _Uitleg commando:_
 
-### Docker search nginx
+### Commando: docker search nginx
 ![Docker search nginx](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20search%20nginx.png)
 _Uitleg commando:_
 
-### Docker rm -f
+### Commando: docker rm -f [naam_container]
 ![Docker rm](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20rm%20-f.png)
 _Uitleg commando:_
 
