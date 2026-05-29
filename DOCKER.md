@@ -176,17 +176,17 @@ Een Dockerfile is een tekstbestand dat alle instructies bevat om een Docker imag
 
 ### Custom Dockerfile + uitleg:
 
-FROM node:22 = 
+FROM node:22 = Bepaling van de starting basis-image. (moderne nodje.js)
 
-WORKDIR /mijn-project = 
+WORKDIR /mijn-project = Aanmaken van de actieve map binnen de container waarin de applicatie zal fungeren.
 
-COPY package.json ./ = 
+COPY package.json ./ = Kopiëren van het bestand: package.json naar de werkmap in de container.
 
-RUN npm install = 
+RUN npm install = Tijdens het bouwen van de image wordt deze commando uitgevoerd om alle benodide pakketjes te installeren.
 
-COPY . . = 
+COPY . . = Kopiëren van de resterende applicatiecode naar de map in de container.
 
-EXPOSE 8080 = 
+EXPOSE 8080 = Om via de browser de applicatie te kunnen openen. Container krijgt informatie dat poort 8080 open moet.
 
-CMD ["node", "app.js"] = 
+CMD ["node", "app.js"] = Finale taak zodanig dat de applicattie opstart zodra de container zal runnen.
 
