@@ -172,7 +172,7 @@ _belangrijke onderdelen & opties:_
 Een Dockerfile is een tekstbestand dat alle instructies bevat om een Docker image te bouwen. De tekstbestand heeft altijd dezelfde naam, namelijk Dockerfile, en heeft bijgevolg geen extensie (.txt, ...). De Dockerfile fungeert als een blauwdruk die de omgevingsconfiguratie (beheer van specifieke instellingen voor verschillende operationele omgevingen) automatiseert, zodanig dat de applicatie volledig functioneert op elke hardware- of cloudomgeving. 
 
 #### Dockerfile
-![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/De%20Dockerfile.png)
+![Dockerfile](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/-Dockerfile.png)
 
 ### Custom Dockerfile + uitleg:
 
