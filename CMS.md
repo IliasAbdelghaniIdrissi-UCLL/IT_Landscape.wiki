@@ -12,7 +12,7 @@ Belangrijke concepten voor Drupal:
 # 2. Opstart-instructies
 
 ### Stap 1: Voorbereiding
-Download Docker Desktop en open het programma zodanig dat het opd de achtergrond aan het runnen is.
+[Download Docker Desktop](DOCKER) en open het programma zodanig dat het opd de achtergrond aan het runnen is.
 
 ### Stap 2: Aanmaken folder met een bestand
    1. Maak een nieuw, leeg folder aan.
