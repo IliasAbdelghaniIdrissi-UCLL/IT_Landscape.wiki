@@ -12,14 +12,17 @@ Belangrijke concepten voor Drupal:
 # 2. Opstart-instructies
 
 ### Stap 1: Voorbereiding
-[[Download Docker Desktop|DOCKER#2-installatie-instructies-docker]] en open het programma zodanig dat het opd de achtergrond aan het runnen is.
+[[Download Docker Desktop|DOCKER#2-installatie-instructies-docker]] en open het programma zodanig dat het op de achtergrond runt.
 
-### Stap 2: Aanmaken folder met een bestand
+### Stap 2: Folder met een yml bestand aanmaken
    1. Maak een nieuw, leeg folder aan.
    2. Maak een nieuw tekstbestand aan in deze folder en noem dit exact _docker-compose.yml_.
 ![YML File](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/yml%20file.png)
 
-### Stap 2: Aanmaken folder met een bestand
+### Stap 3: Inhoud _docker-compose.yml_ bestand
+   1. Open het _docker-compose.yml_ bestand met een teksteditor (notepad++, Visual Studio Code,...)
+   2. Plak in dit bestand de YAML-configuratie uit deze [bron](https://drupal.stackexchange.com/questions/287736/setup-drupal-with-docker-clone-repositories-via-deploy-token)
+
 
 
 
