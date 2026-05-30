@@ -40,6 +40,19 @@ Belangrijke concepten voor Drupal:
 
 
 ### Stap 6: Aan de slag!
-   1. Ga in de webbrowser naar http://localhost:8080
-   2. Login: gebruikersnaam= _postgress _| wachtwoord= _example_.
+### Ga in de webbrowser naar http://localhost:8080
+
+### _Volg vervolgens de volgende stappen:_
+
+1. Kies een taal
+![taal](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/choose%20language.png)
+2. Kies een profiel
+![profiel](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/choose%20profile.png)
+3. Verifieer benodigdheden (automatisch)
+4. Zet de database op (gevolgd door automatische installatie van de site)
+![database ](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/Set%20up%20database.png)
+5. Configureer de site
+![Configureer ](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/configure%20site.png)
+Welcome!
+![Welcome](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/welcome!.png)
 
