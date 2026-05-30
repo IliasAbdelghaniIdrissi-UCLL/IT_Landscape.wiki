@@ -39,15 +39,21 @@ _Container zichtbaar via Docker Desktop_
 
 ## Commando's voor het beheren van een MongoDB container:
 
-1. Bekijk draaiende containers
+Bekijk draaiende containers:
 * Commando: docker ps
+![docker ps](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/y%20dockerps.png)
 
-1. Bekijk draaiende containers
-* Commando: docker ps
+Bekijk MongoDB logs:
+* Commando: docker logs <container_naam_of_id>
+* In ons geval: docker logs 8fb08e48efec
+![logs](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/y%20dockerlogs.png)
 
-1. Bekijk draaiende containers
-* Commando: docker ps
+Stop de container:
+* Commando: docker stop <container_naam_of_id>
+* In ons geval: docker stop 8fb08e48efec
+![stop](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/y%20dockerstop.png)
 
-1. Bekijk draaiende containers
-* Commando: docker ps
-
+Herstarten van de database container
+* Commando: docker start <container_naam_of_id>
+* In ons geval: docker start 8fb08e48efec
+![start](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/y%20dockerstart.png)
