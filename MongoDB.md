@@ -18,4 +18,6 @@ Enkele voordelen:
 
 # 2. Installatie MongoDB
 
-### Stap 1: Maak een 
+### Stap 1: Maak een Folder met een .yml bestand aan.
+   1. Maak een nieuw, leeg folder aan.
+   2. Maak een nieuw tekstbestand aan in deze folder en noem dit exact _docker-compose.yml_.
