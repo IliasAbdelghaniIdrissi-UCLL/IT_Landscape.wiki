@@ -14,27 +14,32 @@ Belangrijke concepten voor Drupal:
 ### Stap 1: Voorbereiding
 [[Download Docker Desktop|DOCKER#2-installatie-instructies-docker]] en open het programma zodanig dat het op de achtergrond runt.
 
-### Stap 2: Hosts bestand aanpassen
-   1. Ga naar je lokale hosts -bestand (Linux & mac: /etc/hosts | Windows: C:\Windows\System32\drivers\etc\hosts).
-   2. Voeg deze regel toe aan het bestand: _192.168.89.89 drupalvm.test_
-![hosts](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/hosts.png)
-### Stap 3: Drupal opstarten en installeren
-   1. Open Command prompt of je terminal
-   2. Start met het volgende Docker-commando een instantie van Drupal VM:
-
-* docker run -d -v /sys/fs/cgroup:/sys/fs/cgroup:ro -p 80:80 -p 443:443 --name=drupalvm --privileged geerlingguy/drupal-vm
-
-### Stap : Folder met een yml bestand aanmaken
+### Stap 2: Folder met een yml bestand aanmaken
    1. Maak een nieuw, leeg folder aan.
    2. Maak een nieuw tekstbestand aan in deze folder en noem dit exact _docker-compose.yml_.
 ![YML File](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/yml%20file.png)
 
-### Stap : Inhoud _docker-compose.yml_ bestand
+### Stap 3: Inhoud _docker-compose.yml_ bestand
    1. Open het _docker-compose.yml_ bestand met een teksteditor (notepad++, Visual Studio Code,...)
    2. Plak in dit bestand de YAML-configuratie uit deze [bron](https://docs.drupalvm.com/en/latest/other/docker/). Let op! YAML is gevoelig voor spaties, behoud de exacte structuur en sla dit bestand vervolgens op.
+![inhoud yml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/yml%20file%20inhoud.png)
+
+### Stap 4: Start de container
+   1. Open je terminal in dezelfde map.
+   2. Start de container via deze terminal aan de hand van de volgende commando uit te voeren:
+* docker-compose up -d
+
+![docker-compose up](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20compose%20up%20-d.png)
+
+### Stap 5: Installeer Drupal
+   1. Voer de volgende commando's uit in je PowerShell van het project:
+* Update indien nodig: _docker exec myproject composer self-update --2_
+* Blokkade voor oude code: _docker exec myproject composer config --global policy.advisories.block false_
+* Installeer Drupal (versie 9): _docker exec myproject install-drupal 9.x-dev_
+![installatie Drupal](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20exec%20myproject.png)
 
 
-
-
-
+### Stap 6: Aan de slag!
+   1. Ga in de webbrowser naar http://localhost:8080
+   2. Login: gebruikersnaam & wachtwoord = _drupal_.
 
