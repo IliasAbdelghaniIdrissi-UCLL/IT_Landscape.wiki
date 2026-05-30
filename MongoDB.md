@@ -13,6 +13,9 @@ Enkele voordelen:
 ### Praktische toepassingen
 
 _Content Management Systemen [[CMS|CMS]]_
+
 vodoido
+
 _Real-time Analytics:_
+
 sadasd
