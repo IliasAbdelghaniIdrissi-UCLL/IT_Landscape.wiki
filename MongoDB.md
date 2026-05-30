@@ -42,3 +42,12 @@ _Container zichtbaar via Docker Desktop_
 1. Bekijk draaiende containers
 * Commando: docker ps
 
+1. Bekijk draaiende containers
+* Commando: docker ps
+
+1. Bekijk draaiende containers
+* Commando: docker ps
+
+1. Bekijk draaiende containers
+* Commando: docker ps
+
