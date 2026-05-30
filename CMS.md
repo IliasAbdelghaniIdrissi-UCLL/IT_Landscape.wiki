@@ -56,3 +56,16 @@ Belangrijke concepten voor Drupal:
 Welcome!
 ![Welcome](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/welcome!.png)
 
+# 3. mijn cv-pagina
+   1. Open het contentmenu
+![contentmenu](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/navigeer%20naar%20content.png)
+   2. Klik op de knop _Add content_.
+![content](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/content.png)
+   3. Kies de optie _Basic page_.
+![Basic page](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/basic%20page.png)
+   4. Maak de site en sla het vervolgens op.
+![Maak de site](url)
+
+### Resultaat
+
+
