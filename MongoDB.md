@@ -21,3 +21,4 @@ Enkele voordelen:
 ### Stap 1: Maak een Folder met een .yml bestand aan.
    1. Maak een nieuw, leeg folder aan.
    2. Maak een nieuw tekstbestand aan in deze folder en noem dit exact _docker-compose.yml_.
+![yaml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/yaml%20bestand.png)
