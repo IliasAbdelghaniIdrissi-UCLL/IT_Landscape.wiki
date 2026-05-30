@@ -12,10 +12,10 @@ Enkele voordelen:
 
 ### Praktische toepassingen
 
-_Content Management Systemen [[CMS|CMS]]_
+* Content Management Systemen ([[CMS|CMS]])
+* Real-time Analytics
+* E-commerce productcatalogus
 
-vodoido
+# 2. Installatie MongoDB
 
-_Real-time Analytics:_
-
-sadasd
+### Stap 1: Maak een 
