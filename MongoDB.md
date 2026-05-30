@@ -36,3 +36,9 @@ Enkele voordelen:
 
 _Container zichtbaar via Docker Desktop_
 ![Docker Desktop](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/desktop%20db.png)
+
+## Commando's voor het beheren van een MongoDB container:
+
+1. Bekijk draaiende containers
+* Commando: docker ps
+
