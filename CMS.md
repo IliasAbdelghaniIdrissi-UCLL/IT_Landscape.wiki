@@ -31,6 +31,9 @@ Belangrijke concepten voor Drupal:
 
 ![docker-compose up](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20compose%20up%20terminal.png)
 
+_Container zichtbaar via Docker Desktop_
+![Docker Desktop](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/desktop%201.png)
+
 ### Stap 5: Installeer Drupal
    1. Voer de volgende commando's uit in je PowerShell van het project:
 * Update indien nodig: _docker exec myproject composer self-update --2_
