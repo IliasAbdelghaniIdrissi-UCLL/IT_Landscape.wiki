@@ -12,4 +12,4 @@ Enkele voordelen:
 
 ### Praktische toepassingen
 
-Content Management Systemen (CMS)
+Content Management Systemen ([cms|)
