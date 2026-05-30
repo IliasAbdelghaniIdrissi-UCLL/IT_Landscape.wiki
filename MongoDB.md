@@ -34,3 +34,5 @@ Enkele voordelen:
 * docker-compose up -d
 ![docker-compose up](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20docker%20up.png)
 
+_Container zichtbaar via Docker Desktop_
+![Docker Desktop](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/desktop%20db.png)
