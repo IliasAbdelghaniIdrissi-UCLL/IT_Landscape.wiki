@@ -41,5 +41,7 @@ Belangrijke concepten voor Drupal:
 
 ### Stap 6: Aan de slag!
    1. Ga in de webbrowser naar http://localhost:8080
-   2. Login: gebruikersnaam & wachtwoord = _drupal_.
+   2. Login:
+   * gebruikersnaam: postgress
+   * wachtwoord: example
 
