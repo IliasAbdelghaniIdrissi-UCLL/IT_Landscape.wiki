@@ -21,15 +21,15 @@ Belangrijke concepten voor Drupal:
 
 ### Stap 3: Inhoud _docker-compose.yml_ bestand
    1. Open het _docker-compose.yml_ bestand met een teksteditor (notepad++, Visual Studio Code,...)
-   2. Plak in dit bestand de YAML-configuratie uit deze [bron](https://docs.drupalvm.com/en/latest/other/docker/). Let op! YAML is gevoelig voor spaties, behoud de exacte structuur en sla dit bestand vervolgens op.
-![inhoud yml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/yml%20file%20inhoud.png)
+   2. Plak in dit bestand de YAML-configuratie uit deze [bron](https://hub.docker.com/_/drupal/). Let op! YAML is gevoelig voor spaties, behoud de exacte structuur en sla dit bestand vervolgens op.
+![inhoud yml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/dockercompose%20yml%20file.png)
 
 ### Stap 4: Start de container
    1. Open je terminal in dezelfde map.
    2. Start de container via deze terminal aan de hand van de volgende commando uit te voeren:
 * docker-compose up -d
 
-![docker-compose up](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20compose%20up%20-d.png)
+![docker-compose up](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/docker%20compose%20up%20terminal.png)
 
 ### Stap 5: Installeer Drupal
    1. Voer de volgende commando's uit in je PowerShell van het project:
