@@ -64,7 +64,7 @@ Welcome!
    3. Kies de optie _Basic page_.
 ![Basic page](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/basic%20page.png)
    4. Maak de site en sla het vervolgens op.
-![Maak de site](url)
+![Maak de site](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/maak%20site%20en%20save.png)
 
 ### Resultaat
 
