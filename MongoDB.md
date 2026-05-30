@@ -59,11 +59,14 @@ _Container zichtbaar via Docker Desktop_
 ![start](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/y%20dockerstart.png)
 
 ## Mongo Express
-### Bij het navigeren naar http://localhost:8081/ in onze browser komen we terecht bij de Mongo Express interface. Eerst en vooral krijgen we een pop-up waarbij we moeten inloggen met de volgende gegevens:
+**Bij het navigeren naar http://localhost:8081/ in onze browser komen we terecht bij de Mongo Express interface. Eerst en vooral krijgen we een pop-up waarbij we moeten inloggen met de volgende gegevens:**
 
 * Gebruikerssnaam: mongoexpressuser
 * Wachtwoord: mongoexpresspass
+
 ![login](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/login%20localhost.png)
 
 ### _Mongo Express interface_
 ![interface_](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/pagina%20na%20login.png)
+
+# 3. MongoDB beheer
