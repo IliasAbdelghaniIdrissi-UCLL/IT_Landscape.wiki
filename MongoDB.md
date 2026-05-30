@@ -28,6 +28,9 @@ Enkele voordelen:
    4. Plak in dit bestand de YAML-configuratie uit deze [bron](https://hub.docker.com/_/mongo). Let op! YAML is gevoelig voor spaties, behoud de exacte structuur en sla dit bestand vervolgens op.
 ![yaml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/yaml%20bestand.png)
 
-### Stap 3: Containers starten
+### Stap 3: Start de containers.
+   1. Open je terminal in dezelfde map.
+   2. Start de container via deze terminal aan de hand van de volgende commando uit te voeren:
+* docker-compose up -d
 
 
