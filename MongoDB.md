@@ -1,1 +1,15 @@
 # 1. Inleiding tot MongoDB
+
+### Wat is MongoDB?
+
+MongoDB is een open source NoSQL-database die data opslaat in flexiebele, op JSON-lijkende documenten. Hierdoor is er sprake van een flexibel, dynamisch en zeer aanpasbaar schema waarbij velden per document kunnen verschillen. Deze NoSQL-database is ideaal voor grote hoeveelheden ongestructureerde data vanwege de hoge prestaties in de lees- en schrijfacties.
+
+Enkele voordelen:
+
+* Schaalbaarheid: Toevoegen van servers om belasting te verdelen.
+* Ontwikkelaarsvriendelijk: Data worden opgeslagen in een formaat die herkenbaar is voor de meeste programmeurs. (lijken op objecten die in programmeertalen (zoals JavaScript/Node.js) worden gebruikt.).
+* replicatiefuncite: hoge beschikbaarheid.
+
+### Praktische toepassingen
+
+Content Management Systemen (CMS)
