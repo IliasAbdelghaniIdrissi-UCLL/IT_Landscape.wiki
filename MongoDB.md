@@ -71,3 +71,24 @@ _Container zichtbaar via Docker Desktop_
 
 # 3. MongoDB-beheer
 
+## Schaalbaarheid, Hoogbeschikbaarheid, Back-ups en Herstel 
+
+### Schaalbaarheid 
+Serververdeling bij het gebruik van lees-acties heeft als gevolg dat de database veel sneller reageert onder zware belasting.
+
+### Hoogbeschikbaarheid
+De applicatie heeft geen downtime als de hoofdserver uitvalt aangezien er automatisch een nieuwe hoofdserver word gekozen
+### Het maken van een Back-up
+Binnen de draaiende container is het door het mongodump commando uit te voeren het mogelijk om een back-up te maken van de data.
+* commando: docker exec mongo mongodump --username root --password example --authenticationDatabase admin --archive=/dump.gz --gzip docker cp mongo:/dump.gz ./lokale_backup.gz
+![alt](url)
+
+### Restore- herstellen van een back-up
+Maak gebruik van de mongorestore om een al gemaakte back-up terug te zetten in de Docker-container.
+* commando: docker cp ./lokale_backup.gz mongo:/dump.gz 
+* docker exec mongo mongorestore --username root --password example --authenticationDatabase admin --gzip --archive=/dump.gz
+![alt](url)
+
+## Gebruik van Docker Volumes voor persisente opslag
+
+
