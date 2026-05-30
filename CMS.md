@@ -21,7 +21,7 @@ Belangrijke concepten voor Drupal:
 
 ### Stap 3: Inhoud _docker-compose.yml_ bestand
    1. Open het _docker-compose.yml_ bestand met een teksteditor (notepad++, Visual Studio Code,...)
-   2. Plak in dit bestand de YAML-configuratie uit deze [bron](https://drupal.stackexchange.com/questions/287736/setup-drupal-with-docker-clone-repositories-via-deploy-token)
+   2. Plak in dit bestand de YAML-configuratie uit deze [bron](https://drupal.stackexchange.com/questions/287736/setup-drupal-with-docker-clone-repositories-via-deploy-token). Let op! YAML is gevoelig voor spaties, behoud de exacte structuur en sla dit bestand vervolgens op.
 
 
 
