@@ -24,7 +24,7 @@ Belangrijke concepten voor Drupal:
    2. Plak in dit bestand de YAML-configuratie uit deze [bron](https://hub.docker.com/_/drupal/). Let op! YAML is gevoelig voor spaties, behoud de exacte structuur en sla dit bestand vervolgens op.
 ![inhoud yml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/dockercompose%20yml%20file.png)
 
-### Stap 4: Start de container
+### Stap 4: Start de containers
    1. Open je terminal in dezelfde map.
    2. Start de container via deze terminal aan de hand van de volgende commando uit te voeren:
 * docker-compose up -d
