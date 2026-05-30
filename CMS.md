@@ -68,4 +68,6 @@ Welcome!
 
 ### Resultaat
 
+![cv](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/cv%201.png)
+![cv](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/cv%202.png)
 
