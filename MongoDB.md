@@ -21,16 +21,16 @@ Enkele voordelen:
 ### Stap 1: Voorbereiding (indien nodig)
 [[Download Docker Desktop|DOCKER#2-installatie-instructies-docker]] en open het programma zodanig dat het op de achtergrond runt.
 
-### Stap 2: Maak een Folder met een .yml bestand aan.
+### Stap 2: Maak een Folder met een .yml bestand aan
    1. Maak een nieuw, leeg folder aan.
    2. Maak een nieuw tekstbestand aan in deze folder en noem dit exact _docker-compose.yml_.
    3. Open het _docker-compose.yml_ bestand met een teksteditor (notepad++, Visual Studio Code,...)
    4. Plak in dit bestand de YAML-configuratie uit deze [bron](https://hub.docker.com/_/mongo). Let op! YAML is gevoelig voor spaties, behoud de exacte structuur en sla dit bestand vervolgens op.
 ![yaml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/yaml%20bestand.png)
 
-### Stap 3: Start de containers.
+### Stap 3: Start de containers
    1. Open je terminal in dezelfde map.
    2. Start de container via deze terminal aan de hand van de volgende commando uit te voeren:
 * docker-compose up -d
-
+![docker-compose up](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20docker%20up.png)
 
