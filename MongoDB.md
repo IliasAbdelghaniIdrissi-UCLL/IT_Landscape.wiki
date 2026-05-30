@@ -69,4 +69,4 @@ _Container zichtbaar via Docker Desktop_
 ### _Mongo Express interface_
 ![interface_](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/pagina%20na%20login.png)
 
-# 3. MongoDB beheer
+# 3. Beheer MongoDB 
