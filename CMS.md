@@ -57,17 +57,32 @@ Welcome!
 ![Welcome](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/welcome!.png)
 
 # 3. mijn cv-pagina
-   1. Open het contentmenu
-![contentmenu](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/navigeer%20naar%20content.png)
-   2. Klik op de knop _Add content_.
-![content](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/content.png)
-   3. Kies de optie _Basic page_.
-![Basic page](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/basic%20page.png)
-   4. Maak de site en sla het vervolgens op.
-![Maak de site](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/maak%20site%20en%20save.png)
 
-### Resultaat
+### Stap 1. Maak de content type CV aan.
+_Navigeer naar structure_
+![structure](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/structure.png)
+![Content types](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/content%20types.png)
+![add](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/add%20content%20type.png)
+![cv](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/cv%20content.png)
+### Stap 2. fields aanmaken voor periode, school en soort ervaring.
+![add field](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/add%20field.png)
+![add field](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/add%20field2.png)
+![add field](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/add%20field%203.png)
+![periode](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/periode.png)
+Tussenstap CV Categorieën: Structure --> taxanomy 
+![taxanomy](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/taxonomy.png)
+![vocabolary](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/add%20vocabolary.png)
+_CV Categorieën_
+![CV Categorieën](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/add%20term.png)
+Let op met de reference type (taxonomy) voor de field _soort ervaring_
+![soort ervaring](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/soort%20ervaring.png)
+![soort ervaring](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/soort%20ervaring%20reference%20type.png)
+alle fields:
+![alle fields](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/manage%20fields1.png)
 
-![cv](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/cv%201.png)
-![cv](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/cv%202.png)
+### Stap 3. Categorieën aanmaken
+![alt](url)
+### Stap 4. Content type afmaken
+### Stap 5. CV Data invoeren
+### Stap 6. Opmaken via Views
 
