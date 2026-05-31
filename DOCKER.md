@@ -223,7 +223,7 @@ Docker compose is een tool voor het definiëren van multi-container applicaties.
 * YAML-configuratiebestand =  één configuratie: Alle services en netwerken worden beheert in dit configuratiebestand.
 * Slechts één commando nodig om alles één keer op te starten.
 
-![Docker compose](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/Docker%20compose.png)
+![inhoud yml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/dockercompose%20yml%20file.png)
 
 _Ontleden van compose.yaml bestand met bijbehorende uitleg:_
 
