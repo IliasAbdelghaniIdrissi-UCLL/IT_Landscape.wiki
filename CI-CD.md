@@ -41,5 +41,19 @@
 ### Stap 7: Maak het YAML-bestand ([bron](https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages)), genaamd docker-publish.yml, aan in de map workflows.
 ![yaml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/Z%20YML%20.png)
 
+### Stap 8: Stuur alles naar de GitHub aan de hand van de volgende commando's in de terminal van het projectmap:
+1. Bestanden klaarmaken om te versturen:
+
+   * git add .
+![add](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/zx%20gitadd.png)
+2. Commit (bericht)
+
+   * git commit -m "Dockerfile, broncode en CI/CD pipeline toevoegen"
+![commit](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/zx%20gitcommit.png)
+3. Push
+
+   * git push origin main
+![push](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/zx%20gitpush.png)
+
 
 
