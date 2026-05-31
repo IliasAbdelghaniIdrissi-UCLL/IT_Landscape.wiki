@@ -32,4 +32,8 @@ Kopieer de bestanden in de getting-started-app folder (C:Users\user\getting-star
 ![copy](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/inhoud%20copy.png) ![paste](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20inhoud%20paste.png)
 
 ### Stap 5:
+Maak de Dockerfile (C:Users\user\cicd-opdracht).
+![Dockerfile](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20dockerfile2.png)
+![Dockerfile](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/dockerfile.png)
+
 
