@@ -14,7 +14,7 @@
 
 # 2. Opzetten van een CI/CD pipeline
 
-### Stap 1: Maak een nieuwe repository aan op GitHub.
+### Stap 1: Maak een nieuwe repository aan op GitHub (https://github.com/IliasAbdelghaniIdrissi-UCLL/cicd-opdracht).
 
 ![repo](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20repo.png)
 
