@@ -188,7 +188,7 @@ Een Dockerfile is een tekstbestand dat alle instructies bevat om een Docker imag
 
 **FROM node:18-alpine**
 
-* Bepaling van de starting basis-image. (moderne nodje.js)
+* Bepaling van de starting basis-image.
 
 **WORKDIR /app**
 
