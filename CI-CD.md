@@ -6,6 +6,6 @@ CI (Continuous Integration) is het process waarbij verschillende ontwikkelaars i
 
 ### Voordelen van CI/CD
 
-* Minder menselijke fouten
-* Korte release Cycli
-* Snellere feedback loop
+* Minder menselijke fouten: geautomatiseerde bouw via GitHub Actions.
+* Korte release Cycli: Directe aanpassingen door nieuwe features of bugfixes.
+* Snellere feedback loop: Directe feedback in de Actions-tab bij een eventuele crash.
