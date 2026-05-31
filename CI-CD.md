@@ -29,7 +29,7 @@ Download de broncode van de Docker [voorbeeldapplicatie](https://docs.docker.com
 
 ### Stap 4: 
 Kopieer de bestanden in de getting-started-app folder (C:Users\user\getting-started-app) en plak deze in nieuwe aangepaakte project folder (C:Users\user\cicd-opdracht). Let op! de .git (indien niet zichtbaar: view->show hidden items) niet Kopiëren.
-![copy](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/inhoud%20copy.png) ![paste](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/inhoud%20paste.png)
+![copy](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/inhoud%20copy.png) ![paste](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20inhoud%20paste.png)
 
 ### Stap 5:
 
