@@ -38,8 +38,8 @@
 ### Stap 6: Maak een map genaamd _.github_ en in die map, een map genaamd _workflows_.
 ![mappenstructuur](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20workflows.png)
 
-### Stap 7: Maak het YAML-bestand ([bron](https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages))., genaamd docker-publisher.yml, aan in de map workflows.
-![alt](url)
+### Stap 7: Maak het YAML-bestand ([bron](https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images#publishing-images-to-github-packages)), genaamd docker-publisher.yml, aan in de map workflows.
+![yaml bestand](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/Z%20YML%20.png)
 
 
 
