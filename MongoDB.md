@@ -92,7 +92,7 @@ Maak gebruik van de mongorestore om een al gemaakte back-up terug te zetten in d
 * commando: docker exec 8fb08e48efec mongorestore --username root --password example --authenticationDatabase admin --gzip --archive=/dump.gz
 ![restore](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/y%20restore.png)
 
-## Gebruik van Docker Volumes voor persisente opslag
+## Gebruik van Docker Volumes voor persistente opslag
 
 ### 1. Pas de de Dockerfile aan (_Volumes: -./data:/data/db!_).
 
@@ -121,7 +121,8 @@ Maak gebruik van de mongorestore om een al gemaakte back-up terug te zetten in d
 **Voer de commando's _docker-compose down_ en vervolgends _docker-compose up -d_ uit.**
 ![test](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20test.png)
 
+### 9. De persistente test is voltooid indien test_db nog aanwezig is.
 
-
+![resultaat](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/zy%20resultaat.png)
 
 
