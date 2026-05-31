@@ -17,6 +17,6 @@
    2. [[Installatie MongoDB|MongoDB#2-Installatie-MongoDB]]
    3. [[MongoDB-beheer|MongoDB#3-MongoDB-beheer]] 
 
-## MongoDB
-   1. [[Inleiding CI/CD|CI CD#1-inleiding-CI/CD]]
-   2. [[Opzetten van een CI/CD pipeline|CI CD#2-Opzetten-van-een-CI/CD-pipeline]]
+## CI/CD
+   1. [[Inleiding CI/CD|CI CD#1-inleiding-cicd]]
+   2. [[Opzetten van een CI/CD pipeline|CI CD#2-Opzetten-van-een-cicd-pipeline]]
