@@ -8,8 +8,8 @@
    5. [[Docker Compose|DOCKER#5-docker-compose]]    
 
 ## CMS
-   1. [[Inleiding CMS - Drupal|CMS#1-inleiding-CMS-Drupal]]
-   2. [[Opstart-instructies|CMS#2-Opstart-instructies]]
+   1. [[Inleiding CMS - Drupal|CMS#1-inleiding-cms-drupal]]
+   2. [[Opstart-instructies|CMS#2-opstart-instructies]]
    3. [[Mijn cv-pagina|CMS#3-mijn-cv-pagina]]   
 
 ## MongoDB
