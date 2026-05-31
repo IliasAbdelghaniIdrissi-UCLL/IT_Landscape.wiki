@@ -10,6 +10,8 @@
 * Korte release Cycli: Directe aanpassingen door nieuwe features of bugfixes.
 * Snellere feedback loop: Directe feedback in de Actions-tab bij een eventuele crash.
 
+![CI/CD](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/cicd%20image.png)
+
 # 2. Opzetten van een CI/CD pipeline
 
 ### Stap 1: Maak een nieuwe repository aan op GitHub.
