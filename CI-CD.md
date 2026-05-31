@@ -12,32 +12,30 @@
 
 # 2. Opzetten van een CI/CD pipeline
 
-### Stap 1:
-Maak een nieuwe repository aan op GitHub 
+### Stap 1: Maak een nieuwe repository aan op GitHub.
+
 ![repo](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20repo.png)
 
-### Stap 2:
-Clone deze repository naar je lokale Computer aan de hand van de volgende commando:
+### Stap 2: Clone deze repository naar je lokale Computer aan de hand van de volgende commando:
+
 * git clone https://github.com/IliasAbdelghaniIdrissi-UCLL/cicd-opdracht.git 
 ![clone](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20clone%20repo.png)
 
-### Stap 3:
-Download de broncode van de Docker [voorbeeldapplicatie](https://docs.docker.com/get-started/workshop/02_our_app/) a.d.h.v. de volgende commando in je terminal uit te voeren:
+### Stap 3: Download de broncode van de Docker [voorbeeldapplicatie](https://docs.docker.com/get-started/workshop/02_our_app/) a.d.h.v. de volgende commando in je terminal uit te voeren:
 
 * git clone https://github.com/docker/getting-started-app.git
 ![clone](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20clone%20docker.png)
 
-### Stap 4: 
-Kopieer de bestanden in de getting-started-app folder (C:Users\user\getting-started-app) en plak deze in nieuwe aangepaakte project folder (C:Users\user\cicd-opdracht). Let op! de .git (indien niet zichtbaar: view->show hidden items) niet Kopiëren.
+### Stap 4: Kopieer de bestanden in de getting-started-app folder (C:Users\user\getting-started-app) en plak deze in nieuwe aangepaakte project folder (C:Users\user\cicd-opdracht). Let op! de .git (indien niet zichtbaar: view->show hidden items) niet Kopiëren.
+
 ![copy](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/inhoud%20copy.png) ![paste](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20inhoud%20paste.png)
 
-### Stap 5:
-Maak de Dockerfile (C:Users\user\cicd-opdracht).
+### Stap 5: Maak de Dockerfile (C:Users\user\cicd-opdracht).
+
 ![Dockerfile](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20dockerfile2.png)
 ![Dockerfile](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/dockerfile.png)
 
-### Stap 6:
-Maak een map genaamd _.github_ en in die map, een map genaamd _workflows_
+### Stap 6: Maak een map genaamd _.github_ en in die map, een map genaamd _workflows_.
 ![mappenstructuur](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20workflows.png)
 
 
