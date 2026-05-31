@@ -1,4 +1,4 @@
-# Inleiding CI/CD
+# 1. Inleiding CI/CD
 
 ### Wat is CI/CD?
 
@@ -9,3 +9,22 @@
 * Minder menselijke fouten: geautomatiseerde bouw via GitHub Actions.
 * Korte release Cycli: Directe aanpassingen door nieuwe features of bugfixes.
 * Snellere feedback loop: Directe feedback in de Actions-tab bij een eventuele crash.
+
+# 2. Opzetten van een CI/CD pipeline
+
+### Stap 1:
+Maak een nieuwe repository aan op GitHub 
+![repo](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20repo.png)
+
+### Stap 2:
+Clone deze repository naar je lokale Computer aan de hand van de volgende commando:
+* git clone https://github.com/IliasAbdelghaniIdrissi-UCLL/cicd-opdracht.git 
+![clone](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20clone%20repo.png)
+
+### Stap 3:
+Download de broncode van de Docker [voorbeeldapplicatie](https://docs.docker.com/get-started/workshop/02_our_app/) aan de hand van de volgende commando in je terminal uit te voeren:
+* 
+
+### Stap 1:
+### Stap 1:
+
