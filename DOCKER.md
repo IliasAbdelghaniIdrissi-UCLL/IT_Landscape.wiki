@@ -228,10 +228,10 @@ Docker compose is een tool voor het definiëren van multi-container applicaties.
 _Ontleden van compose.yaml bestand:_
 
 
-* _Drupal_: Hoofdapplicatie.
-* _Image_: image moet gebouwd worden door Docker adhv de Dockerfile.
-* _Ports_: regeling netwerkverkeer.
-* _Volumes_: Persistente data-opslag.
+* _drupal_: Hoofdapplicatie.
+* _image_: image moet gebouwd worden door Docker adhv de Dockerfile.
+* _ports_: regeling netwerkverkeer.
+* _volumes_: Persistente data-opslag.
 * _restart_: Regeling herstarten.
 * _postgres_: Database.
 * _environment_: regeling omgevingsvariabelen.
