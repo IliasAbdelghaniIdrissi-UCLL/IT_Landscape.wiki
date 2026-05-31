@@ -9,5 +9,5 @@
 
 ## CMS
    1. [[Inleiding CMS - Drupal|CMS#1-inleiding-CMS-Drupal]]
-   2. [[Download Docker Desktop|CMS#2-Opstart-instructies]]
-   3. [[Basiscommando's Docker|CMS#3-mijn-cv-pagina]]   
+   2. [[Opstart-instructies|CMS#2-Opstart-instructies]]
+   3. [[Mijn cv-pagina|CMS#3-mijn-cv-pagina]]   
