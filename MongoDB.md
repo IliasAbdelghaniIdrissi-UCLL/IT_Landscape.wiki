@@ -117,5 +117,11 @@ Maak gebruik van de mongorestore om een al gemaakte back-up terug te zetten in d
 7. Druk op de groene _New Document_ know en pas het aan.
 ![New Document](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20pasaan.png) ![test](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20opdracht%20test.png)
 
+8. Test de persisente
+**Voer de commando's _docker-compose down_ en vervolgends _docker-compose up -d_ uit.**
+![test](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20test.png)
+
+
+
 
 
