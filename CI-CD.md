@@ -55,5 +55,16 @@
    * git push origin main
 ![push](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/zx%20gitpush.png)
 
+## Resultaat
+
+### Interface
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/resultaat3.png)
+
+### Actions
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/Resultaat2.png)
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/resultaat1.png)
+
+### Packages
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/resultaat4.png)
 
 
