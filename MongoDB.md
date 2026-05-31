@@ -80,17 +80,17 @@ Serververdeling bij het gebruik van lees-acties heeft als gevolg dat de database
 De applicatie heeft geen downtime als de hoofdserver uitvalt aangezien er automatisch een nieuwe hoofdserver word gekozen
 ### Het maken van een Back-up
 Binnen de draaiende container is het door het mongodump commando uit te voeren het mogelijk om een back-up te maken van de data.
-_Database dump in de container maken_
+
 * commando: docker exec 8fb08e48efec mongodump --username root --password example --authenticationDatabase admin --archive=/dump.gz --gzip
-_De database dump van de container kopiëren naar de locale VM_
 * commando: docker cp 8fb08e48efec:/dump.gz ./lokale_backup.gz
 ![Back-up](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20backup.png)
 
 ### Restore- herstellen van een back-up
 Maak gebruik van de mongorestore om een al gemaakte back-up terug te zetten in de Docker-container.
-* commando: docker cp ./lokale_backup.gz mongo:/dump.gz 
-* docker exec mongo mongorestore --username root --password example --authenticationDatabase admin --gzip --archive=/dump.gz
-![alt](url)
+
+* commando: docker cp ./lokale_backup.gz 8fb08e48efec:/dump.gz
+* commando: docker exec 8fb08e48efec mongorestore --username root --password example --authenticationDatabase admin --gzip --archive=/dump.gz
+![restore](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/y%20restore.png)
 
 ## Gebruik van Docker Volumes voor persisente opslag
 
