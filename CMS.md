@@ -59,7 +59,7 @@ _Container zichtbaar via Docker Desktop_
 Welcome!
 ![Welcome](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/welcome!.png)
 
-# 3. mijn cv-pagina
+# 3. Mijn cv-pagina
 
 ### Stap 1. Maak de content type CV aan.
 _Navigeer naar structure_
