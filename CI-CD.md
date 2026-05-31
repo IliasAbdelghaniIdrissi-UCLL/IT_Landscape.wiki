@@ -59,7 +59,7 @@
 
 ## Resultaat
 
-### [Github link:](https://github.com/IliasAbdelghaniIdrissi-UCLL/cicd-opdracht)
+### [Github link project](https://github.com/IliasAbdelghaniIdrissi-UCLL/cicd-opdracht)
 
 ### Interface
 ![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/resultaat3.png)
