@@ -10,6 +10,8 @@ Enkele voordelen:
 * Ontwikkelaarsvriendelijk: Data worden opgeslagen in een formaat die herkenbaar is voor de meeste programmeurs. (lijken op objecten die in programmeertalen (zoals JavaScript/Node.js) worden gebruikt.).
 * replicatiefuncite: hoge beschikbaarheid.
 
+![alt](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/MongoDB_Logo.svg.png)
+
 ### Praktische toepassingen
 
 * Content Management Systemen ([[CMS|CMS]])
