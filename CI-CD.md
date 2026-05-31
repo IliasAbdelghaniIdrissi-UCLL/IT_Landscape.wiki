@@ -22,7 +22,7 @@ Clone deze repository naar je lokale Computer aan de hand van de volgende comman
 ![clone](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20clone%20repo.png)
 
 ### Stap 3:
-Download de broncode van de Docker [voorbeeldapplicatie](https://docs.docker.com/get-started/workshop/02_our_app/) aan de hand van de volgende commando in je terminal uit te voeren:
+Download de broncode van de Docker [voorbeeldapplicatie](https://docs.docker.com/get-started/workshop/02_our_app/) a.d.h.v. de volgende commando in je terminal uit te voeren:
 * 
 
 ### Stap 1:
