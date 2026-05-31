@@ -100,6 +100,9 @@ Header toevoegen
 Format aanpassen: Format - fields - add soort ervaring, School, Periode en Body
 ![format](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/Format%20-%20fields%20-%20add.png)
 
+### Stap 6. Toevoegen thema
+
+**Download een thema (dit geval: Bootstrap) via de officiele [Drupal Themes pagina](https://www.drupal.org/project/project_theme)**
 
 # Resultaat
 
