@@ -94,4 +94,28 @@ Maak gebruik van de mongorestore om een al gemaakte back-up terug te zetten in d
 
 ## Gebruik van Docker Volumes voor persisente opslag
 
+1. Pas de de Dockerfile aan (_Volumes: -./data:/data/db!_).
+
+![Dockerfile](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/DFA.png)
+
+2. Start de container via deze terminal aan de hand van de volgende commando uit te voeren:
+* docker-compose up -d
+![docker-compose up](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20docker%20up.png)
+
+3. Navigeer naar http://localhost:8081/.
+![localhost](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/localh.png)
+
+4. Druk voor local op de blauwe _Create database_ knop met een bijbehorende naam.
+![dbtest](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20testdb.png)
+
+5. Druk op _test_db_.
+![testdb](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20druk.png)
+
+6. Creëer een collection met een bijbehorende naam.
+![collections](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/collections.png)
+
+7. Druk op de groene _New Document_ know en pas het aan.
+![New Document](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20pasaan.png) ![test](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20opdracht%20test.png)
+
+
 
