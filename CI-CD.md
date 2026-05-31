@@ -36,4 +36,9 @@ Maak de Dockerfile (C:Users\user\cicd-opdracht).
 ![Dockerfile](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20dockerfile2.png)
 ![Dockerfile](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/dockerfile.png)
 
+### Stap 6:
+Maak een map genaamd _.github_ en in die map, een map genaamd _workflows_
+![mappenstructuur](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20workflows.png)
+
+
 
