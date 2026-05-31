@@ -23,8 +23,13 @@ Clone deze repository naar je lokale Computer aan de hand van de volgende comman
 
 ### Stap 3:
 Download de broncode van de Docker [voorbeeldapplicatie](https://docs.docker.com/get-started/workshop/02_our_app/) a.d.h.v. de volgende commando in je terminal uit te voeren:
-* 
 
-### Stap 1:
-### Stap 1:
+* git clone https://github.com/docker/getting-started-app.git
+![clone](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/z%20clone%20docker.png)
+
+### Stap 4: 
+Kopieer de bestanden in de getting-started-app folder (C:Users\user\getting-started-app) en plak deze in nieuwe aangepaakte project folder (C:Users\user\cicd-opdracht). Let op! de .git (indien niet zichtbaar: view->show hidden items) niet Kopiëren.
+![copy](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/inhoud%20copy.png) ![paste](https://github.com/IliasAbdelghaniIdrissi-UCLL/IT_Landscape/blob/main/wiki_images/inhoud%20paste.png)
+
+### Stap 5:
 
